@@ -79,7 +79,7 @@ I was really surprised by the amount of dust bunnies and dust in the laptop. It 
 
 **November 2026**
 
-Time to get AI proficient.
+[Time to get AI proficient](https://thequietlife.io/ai.html).
 __________________
 
 Sources: 
