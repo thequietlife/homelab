@@ -76,6 +76,10 @@ alt="2015 macbook pro installed with ubuntu racoon" width="400"/>
 The pentalobe screwdriver I ordered from AliExpress is really good. It feels nice and smooth. I bought a kit of screwdrivers from my local hardware a while ago and they felt awful, the grips were really scratchy. This screwdriver was under $2 and fit really well in the screw holes.
 I was really surprised by the amount of dust bunnies and dust in the laptop. It was rewarding taking the time to wipe away the dust. The fan still has a bit of embedded dust but overall the inside of the MBP is heaps better than when I opened it. I'd definitely recommend opening up a older laptop and checking to see if it needs a clean. I'm hoping it will help the fan and general laptop work smoother.
 
+
+**November 2026**
+
+Time to get AI proficient.
 __________________
 
 Sources: 
